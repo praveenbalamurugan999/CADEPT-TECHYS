@@ -1,0 +1,440 @@
+/* pops */
+
+.popup .overlay, .popups .overlay, .popupss .overlay, .popupsss .overlay,
+.popupssss .overlay, .popupsssss .overlay, .popupssssss .overlay, 
+.popupsssssss .overlay, .popupssssssss .overlay, .popupsssssssss .overlay,
+
+.popupi .overlay, .popupi1 .overlay, .popupi2 .overlay, .popupi3 .overlay, 
+.popupi4 .overlay, .popupi5 .overlay, .popupi6 .overlay,
+
+.popupe .overlay, .popupe1 .overlay, .popupe2 .overlay, .popupe3 .overlay, 
+.popupe4 .overlay, .popupe5 .overlay
+
+{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1;
+    display: none;
+}
+
+
+.popup .content, .popups .content, .popupss .content, .popupsss .content,
+.popupssss .content, .popupsssss .content, .popupssssss .content, 
+.popupsssssss .content, .popupssssssss .content, .popupsssssssss .content,
+
+.popupi .content, .popupi1 .content, .popupi2 .content, .popupi3 .content, 
+.popupi4 .content, .popupi5 .content, .popupi6 .content,
+
+.popupe .content, .popupe1 .content, .popupe2 .content, .popupe3 .content, 
+.popupe4 .content, .popupe5 .content
+
+{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    background-image: url(../newimg/bgall1.jpg);
+    border-radius: 40px;
+    width: 400px;
+    height: 450px;
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+.popup.active .overlay, .popups.active .overlay, .popupss.active .overlay, .popupsss.active .overlay,
+.popupssss.active .overlay, .popupsssss.active .overlay, .popupssssss.active .overlay, 
+.popupsssssss.active .overlay, .popupssssssss.active .overlay, .popupsssssssss.active .overlay,
+
+.popupi.active .overlay, .popupi1.active .overlay, .popupi2.active .overlay, .popupi3.active .overlay, 
+.popupi4.active .overlay, .popupi5.active .overlay, .popupi6.active .overlay,
+
+.popupe.active .overlay, .popupe1.active .overlay, .popupe2.active .overlay, .popupe3.active .overlay, 
+.popupe4.active .overlay, .popupe5.active .overlay
+
+{
+    display: block;
+}
+
+.popup.active .content, .popups.active .content, .popupss.active .content, .popupsss.active .content,
+.popupssss.active .content, .popupsssss.active .content, .popupssssss.active .content, 
+.popupsssssss.active .content, .popupssssssss.active .content, .popupsssssssss.active .content,
+
+.popupi.active .content, .popupi1.active .content, .popupi2.active .content, .popupi3.active .content, 
+.popupi4.active .content, .popupi5.active .content, .popupi6.active .content,
+
+.popupe.active .content, .popupe1.active .content, .popupe2.active .content, .popupe3.active .content, 
+.popupe4.active .content, .popupe5.active .content
+
+{
+    transition: all 300ms ease-in-out;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.popup .content{
+    top: 200%;
+}
+
+.popups .content{
+    top: 200%;
+}
+
+.popupss .content{
+    top: 200%;
+}
+
+.popupsss .content{
+    top: 290%;
+}
+
+.popupssss .content{
+    top: 290%;
+}
+
+.popupsssss .content{
+    top: 290%;
+}
+
+.popupssssss .content{
+    top: 380%;
+}
+
+.popupsssssss .content{
+    top: 380%;
+}
+
+.popupssssssss .content{
+    top: 380%;
+}
+
+.popupsssssssss .content{
+    top: 470%;
+}
+
+/* ---------------- */
+
+.popupi .content{
+    top: 590%;
+}
+
+.popupi1 .content{
+    top: 590%;
+}
+
+.popupi2 .content{
+    top: 590%;
+}
+
+.popupi3 .content{
+    top: 680%;
+}
+
+.popupi4 .content{
+    top: 680%;
+}
+
+.popupi5 .content{
+    top: 680%;
+}
+
+.popupi6 .content{
+    top: 770%;
+}
+
+/* -------------------- */
+
+
+.popupe .content{
+    top: 908%;
+}
+
+.popupe1 .content{
+    top: 908%;
+}
+
+.popupe2 .content{
+    top: 908%;
+}
+
+.popupe3 .content{
+    top: 995%;
+}
+
+.popupe4 .content{
+    top: 995%;
+}
+
+.popupe5 .content{
+    top: 995%;
+}
+
+/* ---------------------- */
+
+#allinputs input
+{
+    margin-top: 20px;
+    width: 300px;
+    height: 25px;
+    margin-bottom: 0px;
+    border-radius: 5px;
+    text-align: center;
+    
+    background-color: white;
+    color: black;
+    font-weight: 400;
+
+    border: 2px solid white;
+    
+}
+
+#allinputs textarea
+{
+    width: 300px;
+    height: 50px;
+    border-radius: 12px;
+    margin-bottom: 0px;
+    margin-top: 20px;
+    text-align: center;
+    
+    background-color: white;
+    color: black;
+    font-weight: 400;
+
+    border: 2px solid white;
+}
+
+.getin h1{
+    color: yellow;
+    font-size: 30px;
+}
+
+.msgbtn button{
+    background-color: aqua;
+    color: black;
+    font-weight: 600;
+    height: 45px;
+    width: 100px;
+    border-radius: 15px;
+    font-size: 18px;
+}
+
+.msgbtn button:hover{
+    cursor: pointer;
+    background-color: gray;
+    color: whitesmoke;
+    font-weight: 900;
+    transform: scale(1.1);
+}
+
+#allinputs input:placeholder-shown
+{
+    font-size: 13px;
+}
+
+#allinputs textarea:placeholder-shown
+{
+    font-size: 15px;
+    padding: 10px;
+}
+
+#allinputs input::placeholder, #allinputs textarea::placeholder{
+    color: black;
+}
+
+#navs{
+    margin-left: -50px;
+}
+
+@media screen and (max-width: 700px) {
+
+
+
+    .popup .content, .popups .content, .popupss .content, .popupsss .content,
+    .popupssss .content, .popupsssss .content, .popupssssss .content, 
+    .popupsssssss .content, .popupssssssss .content, .popupsssssssss .content,
+
+    .popupi .content, .popupi1 .content, .popupi2 .content, .popupi3 .content, 
+    .popupi4 .content, .popupi5 .content, .popupi6 .content,
+
+    .popupe .content, .popupe1 .content, .popupe2 .content, .popupe3 .content, 
+    .popupe4 .content, .popupe5 .content
+    
+    {
+        position: absolute;
+        transform: translate(-50%, -50%) scale(0);
+        background-image: url(../newimg/bgall1.jpg);
+        border-radius: 10px;
+        width: 250px;
+        height: 380px;
+        z-index: 2;
+        text-align: center;
+        padding: 20px;
+        box-sizing: border-box;
+        left: 50%;
+
+    }
+
+
+    .popup .content{
+        top: 145%;
+    }
+    
+    .popups .content{
+        top: 204%;
+    }
+    
+    .popupss .content{
+        top: 260%;
+    }
+    
+    .popupsss .content{
+        top: 315%;
+    }
+    
+    .popupssss .content{
+        top: 370%;
+    }
+    
+    .popupsssss .content{
+        top: 425%;
+    }
+    
+    .popupssssss .content{
+        top: 480%;
+    }
+    
+    .popupsssssss .content{
+        top: 540%;
+    }
+    
+    .popupssssssss .content{
+        top: 590%;
+    }
+    
+    .popupsssssssss .content{
+        top: 645%;
+    }
+    
+    /* ---------------- */
+    
+    .popupi .content{
+        top: 725%;
+    }
+    
+    .popupi1 .content{
+        top: 785%;
+    }
+    
+    .popupi2 .content{
+        top: 840%;
+    }
+    
+    .popupi3 .content{
+        top: 900%;
+    }
+    
+    .popupi4 .content{
+        top: 955%;
+    }
+    
+    .popupi5 .content{
+        top: 1015%;
+    }
+    
+    .popupi6 .content{
+        top: 1075%;
+    }
+    
+    /* -------------------- */
+    
+    
+    .popupe .content{
+        top: 1160%;
+    }
+    
+    .popupe1 .content{
+        top: 1215%;
+    }
+    
+    .popupe2 .content{
+        top: 1270%;
+    }
+    
+    .popupe3 .content{
+        top: 1325%;
+    }
+    
+    .popupe4 .content{
+        top: 1380%;
+    }
+    
+    .popupe5 .content{
+        top: 1435%;
+    }
+    
+    /* ---------------------- */
+
+    #allinputs input
+    {
+        width: 150px;
+        height: 25px;
+        margin-bottom: -20px;
+        border-radius: 12px;
+        text-align: center;
+    }
+
+    #allinputs textarea
+    {
+        width: 150px;
+        height: 40px;
+        border-radius: 12px;
+        margin-bottom: -10px;
+        text-align: center;
+    }
+
+    .msgbtn button{
+        background-color: orangered;
+        height: 30px;
+        width: 70px;
+        border-radius: 15px;
+        font-size: 12px;
+        margin-top: -10px;
+    }
+    
+    .msgbtn button:hover{
+        cursor: pointer;
+        background-color: aqua;
+    }
+    
+    #allinputs input:placeholder-shown
+    {
+        font-size: 10px;
+    }
+    
+    #allinputs textarea:placeholder-shown
+    {
+        font-size: 12px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    #boxes{
+        width: 420px;
+        margin-left: -100px;
+    }
+ 
+    .getin h1{
+        color: yellow;
+        font-size: 20px;
+    }
+
+    #navs{
+        margin-left: 0px;
+    }
+}
+
